@@ -1,4 +1,4 @@
-# Welcome to the annuaire OpenData.tg wiki!
+# Bienvenue sur page wiki de l'annuaire OpenData.tg!
 Cette plateforme est un annuaire qui liste les plateformes OpenData du Togo. Nous avons décidé de faire des plateformes par thématique.
 
 ## Présentation
